@@ -1,0 +1,14 @@
+/home/diego/Documents/diego_dev/persona/bin/Debug/net8.0/persona
+/home/diego/Documents/diego_dev/persona/bin/Debug/net8.0/persona.deps.json
+/home/diego/Documents/diego_dev/persona/bin/Debug/net8.0/persona.runtimeconfig.json
+/home/diego/Documents/diego_dev/persona/bin/Debug/net8.0/persona.dll
+/home/diego/Documents/diego_dev/persona/bin/Debug/net8.0/persona.pdb
+/home/diego/Documents/diego_dev/persona/obj/Debug/net8.0/persona.GeneratedMSBuildEditorConfig.editorconfig
+/home/diego/Documents/diego_dev/persona/obj/Debug/net8.0/persona.AssemblyInfoInputs.cache
+/home/diego/Documents/diego_dev/persona/obj/Debug/net8.0/persona.AssemblyInfo.cs
+/home/diego/Documents/diego_dev/persona/obj/Debug/net8.0/persona.csproj.CoreCompileInputs.cache
+/home/diego/Documents/diego_dev/persona/obj/Debug/net8.0/persona.dll
+/home/diego/Documents/diego_dev/persona/obj/Debug/net8.0/refint/persona.dll
+/home/diego/Documents/diego_dev/persona/obj/Debug/net8.0/persona.pdb
+/home/diego/Documents/diego_dev/persona/obj/Debug/net8.0/persona.genruntimeconfig.cache
+/home/diego/Documents/diego_dev/persona/obj/Debug/net8.0/ref/persona.dll
